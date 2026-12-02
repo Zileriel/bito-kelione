@@ -633,10 +633,6 @@
         height: 112px;
         flex: none;
         overflow: auto;
-        /* background: #0c1024;
-        border: 2px solid var(--line);
-        border-radius: 12px;
-        padding: 8px 12px; */
         font: 12.5px/1.6 var(--mono);
         white-space: pre-wrap;
 
@@ -1217,7 +1213,7 @@
       .banner .tag {
         background: #fffbe8f2;
         border: 3px solid #2b2350;
-        border-left: 10px solid var(--c);
+        /* border-left: 10px solid var(--c); */
         color: #2b2350;
       }
       .node span {
@@ -1305,6 +1301,7 @@
       .winbar {
         color: #6a5f94;
       }
+
       .console {
         background: var(--cream);
         color: #2c2547;
@@ -8140,6 +8137,10 @@
               : "none";
           document.body.style.backgroundSize = "cover";
           document.body.style.backgroundColor = "#10142b";
+          if (view.name == "map") {
+            document.body.style.backgroundSize = "cover";
+            document.body.style.backgroundImage = `url("./assets/map2.jpg")`;
+          }
           if (view.name === "title") return titleScreen();
           app.append(hud());
           if (view.name === "map") mapScreen();
